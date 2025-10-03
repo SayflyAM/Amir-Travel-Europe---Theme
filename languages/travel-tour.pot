@@ -1,0 +1,1416 @@
+# Copyright (C) 2025 thebootstrapthemes
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Travel Tour Pro 3.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/travel-tour\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-03-31T11:04:37+02:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: travel-tour\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Travel Tour Pro"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://thebootstrapthemes.com/travel-tour/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Travel Tour WordPress Theme is a free WordPress theme made focusing on travel & tour operators. This theme is based on WP Travel Engine WordPress Plugin. This theme is very lightweight, easy to use, SEO friendly and customizable according to your necessity and desire. This is one of the best WordPress theme designed for travel tour, travel blogging, trekking, travel agency, travel booking, tour operators, bloggers & blogging, hotel reservation, tourism, lifestyle, vacation, holidays, ticketing, adventure, small medium and large scale organisations etc. Check out Demo at: https://thebootstrapthemes.com/preview/?demo=travel-tour-1"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "thebootstrapthemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://thebootstrapthemes.com"
+msgstr ""
+
+#. translators: 1: title.
+#: comments.php:33
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:39
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:78
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:90
+msgid "Your Name"
+msgstr ""
+
+#: comments.php:94
+msgid "Your Email"
+msgstr ""
+
+#: comments.php:98
+msgid "Your Website"
+msgstr ""
+
+#: comments.php:103
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+
+#: comments.php:107
+msgid "Your Comment"
+msgstr ""
+
+#: footer.php:22
+msgid "Powered by"
+msgstr ""
+
+#: footer.php:22
+msgid "https://wordpress.org"
+msgstr ""
+
+#: footer.php:22
+msgid "WordPress"
+msgstr ""
+
+#: footer.php:22
+msgid "Theme by"
+msgstr ""
+
+#: footer.php:22
+msgid "TheBootstrapThemes"
+msgstr ""
+
+#: functions.php:98
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:385
+msgid "Facebook"
+msgstr ""
+
+#: functions.php:386
+msgid "Twitter"
+msgstr ""
+
+#: functions.php:387
+msgid "Pinterest"
+msgstr ""
+
+#: functions.php:388
+msgid "Instagram"
+msgstr ""
+
+#: functions.php:389
+msgid "Youtube"
+msgstr ""
+
+#: functions.php:390
+msgid "LinkedIn"
+msgstr ""
+
+#: functions.php:391
+msgid "Tripadvisor"
+msgstr ""
+
+#: functions.php:421
+msgid "&laquo;"
+msgstr ""
+
+#: functions.php:422
+msgid "&raquo;"
+msgstr ""
+
+#: inc/admin/dashboard.php:51
+msgid "%1$s action required"
+msgid_plural "%1$s actions required"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/admin/dashboard.php:53
+msgid "Travel Tour %s"
+msgstr ""
+
+#: inc/admin/dashboard.php:55
+#: inc/admin/dashboard.php:58
+#: inc/starter-content.php:91
+msgid "Travel Tour"
+msgstr ""
+
+#: inc/admin/dashboard.php:104
+msgid "Welcome to %1$s - Version %2$s"
+msgstr ""
+
+#: inc/admin/dashboard.php:105
+msgid "%s"
+msgstr ""
+
+#: inc/admin/dashboard.php:111
+msgid "Getting Started"
+msgstr ""
+
+#: inc/admin/dashboard.php:112
+msgid "Demo Import"
+msgstr ""
+
+#: inc/admin/dashboard.php:114
+msgid "Get Premium"
+msgstr ""
+
+#: inc/admin/dashboard.php:144
+msgid "Details"
+msgstr ""
+
+#: inc/admin/dashboard.php:161
+msgid "Required Plugins"
+msgstr ""
+
+#: inc/admin/dashboard.php:163
+msgid "To take full advantage of the %s functionality, please install the following plugins."
+msgstr ""
+
+#: inc/admin/dashboard.php:174
+#: inc/admin/dashboard.php:180
+msgid "Import Demo content"
+msgstr ""
+
+#: inc/admin/dashboard.php:176
+msgid "Save time by importing the Demo Content with just a couple of clicks. Your website will be set up and ready to customize in minutes!"
+msgstr ""
+
+#: inc/admin/dashboard.php:177
+msgid "Have you already imported the Demo Content? Feel free to close this message."
+msgstr ""
+
+#: inc/admin/dashboard.php:186
+msgid "Theme Customizer"
+msgstr ""
+
+#: inc/admin/dashboard.php:187
+msgid "With %s, you can easily customize all theme settings using the Theme Customizer. Begin customizing your site by clicking on \"Customize\"."
+msgstr ""
+
+#: inc/admin/dashboard.php:189
+msgid "Customize your site"
+msgstr ""
+
+#: inc/admin/dashboard.php:193
+msgid "Theme Documentation"
+msgstr ""
+
+#: inc/admin/dashboard.php:194
+msgid "Need help with setting up and configuring the %s theme? Please, take a look at our documentation pages."
+msgstr ""
+
+#: inc/admin/dashboard.php:196
+msgid "Check Documentation"
+msgstr ""
+
+#: inc/admin/dashboard.php:200
+msgid "Theme Support"
+msgstr ""
+
+#: inc/admin/dashboard.php:201
+msgid "Require further assistance with your %s theme? Please describe your issue in the contact form. We love helping our customers with their WordPress sites!"
+msgstr ""
+
+#: inc/admin/dashboard.php:203
+msgid "Contact Us"
+msgstr ""
+
+#: inc/admin/dashboard.php:219
+msgid "To import a Demo site, you must first install and activate the %1$s plugin."
+msgstr ""
+
+#: inc/admin/dashboard.php:318
+msgid "Get %s Pro now!"
+msgstr ""
+
+#: inc/admin/dashboard.php:331
+msgid "Enjoyed %1$s? Please leave us a %2$s review. Your support means a lot to us!"
+msgstr ""
+
+#: inc/admin/dashboard.php:427
+msgid "Install Now"
+msgstr ""
+
+#: inc/admin/dashboard.php:437
+msgid "Activate Now"
+msgstr ""
+
+#: inc/custom-controls/dropdown-posttype/class-dropdown-posttype-control.php:36
+#: inc/custom-controls/dropdown-taxonomies/class-dropdown-taxonomies-control.php:42
+#: inc/custom-controls/posttype-taxonomies/class-post-type-taxonomies-control.php:34
+msgid "Select"
+msgstr ""
+
+#: inc/custom-controls/repeater/class-control-repeater.php:74
+msgid "row"
+msgstr ""
+
+#: inc/custom-controls/repeater/class-control-repeater.php:82
+msgid "Add new %s"
+msgstr ""
+
+#: inc/custom-controls/repeater/class-control-repeater.php:238
+msgid "Limit: %s rows"
+msgstr ""
+
+#: inc/custom-controls/repeater/class-control-repeater.php:369
+msgid "Hex Value"
+msgstr ""
+
+#: inc/customizer/panels/general-panel.php:13
+#: inc/customizer/panels/general-panel.php:14
+msgid "General Options"
+msgstr ""
+
+#: inc/customizer/panels/homepage-panel.php:13
+#: inc/customizer/panels/homepage-panel.php:14
+msgid "Travel Tour Options"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:14
+#: inc/customizer/sections/general-panel/blog-list.php:15
+msgid "Blog List Options"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:27
+msgid "Post View :"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:32
+msgid "Grid View"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:33
+msgid "List View"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:34
+msgid "Fullwidth View"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:46
+msgid "Hide / Show Details"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:51
+msgid "Show post author"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:52
+msgid "Show post date"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:53
+msgid "Show Categories"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:54
+msgid "Show Tags"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/blog-list.php:55
+msgid "Show number of comments"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:15
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:26
+msgid "Primary Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:40
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:58
+msgid "Dark Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:71
+msgid "Light Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:84
+msgid "Text Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:98
+msgid "Footer Color"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:116
+msgid "Choose colors that perfectly align with your brand."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:119
+msgid "Additional color options for various parts of your website."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/colors.php:123
+#: inc/customizer/sections/general-panel/footer.php:77
+#: inc/customizer/sections/general-panel/typography.php:178
+#: inc/customizer/sections/homepage-sections/search-section.php:61
+#: inc/customizer/sections/homepage-sections/slider-section.php:115
+#: inc/customizer/sections/homepage-sections/trips-section.php:116
+#: inc/customizer/sections/sort-homepage-section.php:90
+msgid "Upgrade Now"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/footer.php:13
+msgid "Footer Section"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/footer.php:26
+msgid "Number of footer widgets"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/footer.php:52
+msgid "Copyright :"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/footer.php:70
+msgid "Want the full control over your copyright?"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/footer.php:73
+msgid "Remove WordPress links from the copyright"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:14
+#: inc/customizer/sections/general-panel/general.php:15
+msgid "Top Panel"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:26
+msgid "Hide / Show Search Field"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:42
+msgid "Contact Number"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:58
+msgid "Contact Email"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:79
+#: inc/customizer/sections/general-panel/general.php:82
+msgid "Social Media"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:88
+msgid "Select Social Media"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/general.php:94
+msgid "Social Media Links"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:14
+msgid "Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:28
+msgid "Page Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:29
+msgid "The is global sidebar layout for pages. You can override the layout setting for individual pages: Pages -> Edit page -> Page Settings -> Sidebar layout."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:34
+#: inc/customizer/sections/general-panel/sidebar.php:64
+#: inc/customizer/sections/general-panel/sidebar.php:95
+msgid "Sidebar at left"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:35
+#: inc/customizer/sections/general-panel/sidebar.php:65
+#: inc/customizer/sections/general-panel/sidebar.php:96
+msgid "Sidebar at right"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:36
+#: inc/customizer/sections/general-panel/sidebar.php:66
+#: inc/customizer/sections/general-panel/sidebar.php:97
+msgid "No sidebar"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:58
+msgid "Post Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:59
+msgid "The is global sidebar layout for posts. You can override the layout setting for individual posts: Posts -> Edit post -> Post Settings -> Sidebar layout."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:89
+msgid "Blog Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/sidebar.php:90
+msgid "The is special sidebar layout for the blog page."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/site-identity.php:49
+msgid "Logo Size"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/site-identity.php:65
+msgid "Site Identity Font Family"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:8
+#: inc/customizer/sections/general-panel/typography.php:9
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:22
+msgid "Choose Font Family For Your Site"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:37
+msgid "Choose Font Size"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:60
+#: inc/customizer/sections/general-panel/typography.php:124
+msgid "Font Weight"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:77
+msgid "Line Height"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:95
+msgid "Heading Options :"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:109
+msgid "Font Family"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:152
+msgid "Heading "
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:152
+msgid " Size"
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:171
+msgid "Choose fonts that resonate with your target audience."
+msgstr ""
+
+#: inc/customizer/sections/general-panel/typography.php:174
+msgid "Select from more than 850 Google Fonts."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:12
+#: inc/customizer/sections/sort-homepage-section.php:31
+#: inc/customizer/sections/sort-homepage-section.php:50
+msgid "Banner Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:21
+#: inc/customizer/sections/homepage-sections/blog-section.php:24
+#: inc/customizer/sections/homepage-sections/cta-section.php:25
+#: inc/customizer/sections/homepage-sections/info-section.php:25
+#: inc/customizer/sections/homepage-sections/slider-section.php:27
+#: inc/customizer/sections/homepage-sections/special-offer.php:28
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:26
+#: inc/customizer/sections/homepage-sections/trips-section.php:27
+msgid "Hide / Show"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:34
+msgid "Banner Title"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:51
+#: inc/customizer/sections/homepage-sections/cta-section.php:93
+#: inc/customizer/sections/homepage-sections/info-section.php:74
+msgid "Description"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:69
+#: inc/customizer/sections/homepage-sections/cta-section.php:125
+msgid "CTA Label"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:82
+#: inc/customizer/sections/homepage-sections/cta-section.php:109
+msgid "CTA Link"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/banner-section.php:99
+msgid "Hide / Show search field"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/blog-section.php:12
+msgid "Blog Posts"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/blog-section.php:13
+msgid "Blog Posts :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/blog-section.php:41
+msgid "Choose Category"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/blog-section.php:54
+#: inc/customizer/sections/homepage-sections/cta-section.php:77
+#: inc/customizer/sections/homepage-sections/info-section.php:70
+#: inc/customizer/sections/homepage-sections/slider-section.php:57
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:44
+#: inc/customizer/sections/homepage-sections/trips-section.php:57
+msgid "Title"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/blog-section.php:66
+#: inc/customizer/sections/homepage-sections/slider-section.php:69
+#: inc/customizer/sections/homepage-sections/trips-section.php:69
+msgid "Number of posts"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:12
+#: inc/customizer/sections/sort-homepage-section.php:37
+#: inc/customizer/sections/sort-homepage-section.php:52
+msgid "CTA Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:13
+msgid "CTA section :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:43
+msgid "-- No page --"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:50
+msgid "Select a page :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:67
+msgid "Or set custom content :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/cta-section.php:138
+msgid "Image"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:12
+#: inc/customizer/sections/sort-homepage-section.php:33
+#: inc/customizer/sections/sort-homepage-section.php:51
+msgid "Quick Info Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:13
+msgid "Quick Info section :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:45
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:64
+msgid "Background Color"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:61
+msgid "Add Info blocks"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:64
+msgid "Info Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/info-section.php:78
+msgid "Thumbnail"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:12
+msgid "Advanced Search Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:13
+msgid "Advanced Search Section :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:30
+msgid "Hide / Show advanced search"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:31
+msgid "Having trouble displaying the Advanced search form? Go to WP Travel Engine -> Settings -> General -> <a href=\"/wp-admin/edit.php?post_type=booking&page=class-wp-travel-engine-admin.php\" target=\"_blank\">Page Settings</a>. There, save the settings, and enable the search form again."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:54
+msgid "Show the Advanced search section so that users can easily find their preferred trip."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/search-section.php:57
+msgid "Search trips by Destination, Activities, Duration, and Budget"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:15
+#: inc/customizer/sections/sort-homepage-section.php:34
+msgid "Slider Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:16
+msgid "Choose your content to be displayed iin the slider :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:44
+#: inc/customizer/sections/homepage-sections/trips-section.php:44
+msgid "Choose category"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:86
+msgid "Slider Layout"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:108
+msgid "Choose the styling of your slider."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/slider-section.php:111
+msgid "Select from three beautiful slider layouts."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/special-offer.php:15
+msgid "Special Offer"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/special-offer.php:16
+msgid "Special Offer & Packages :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/special-offer.php:47
+msgid "Choose package"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:14
+#: inc/customizer/sections/sort-homepage-section.php:39
+#: inc/customizer/sections/sort-homepage-section.php:54
+msgid "Testimonial Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:40
+msgid "What our clients have to say about us"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:78
+msgid "Use widget"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:79
+msgid "Insert your own testimonials into the \"Testimonials\" widget on the <a href=\"/wp-admin/widgets.php\" target=\"_blank\">Widgets page</a>. Separate individual testimonials by new line."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:89
+msgid "Use shortcode"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/testimonial-section.php:90
+msgid "You can use external plugin to display testimonials from Tripadvisor, Hotels.com, Booking.com and more. Insert the plugin shortcode below:"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/trips-section.php:15
+msgid "Trip Section"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/trips-section.php:16
+msgid "Trip Section :"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/trips-section.php:86
+msgid "Trip Layouts"
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/trips-section.php:109
+msgid "Choose the styling of your tours."
+msgstr ""
+
+#: inc/customizer/sections/homepage-sections/trips-section.php:112
+msgid "Select from four beautiful card layouts."
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:12
+#: inc/customizer/sections/sort-homepage-section.php:13
+msgid "Rearrange Home Sections"
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:32
+msgid "Search Section"
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:35
+msgid "Trips Section"
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:36
+msgid "Offer Section"
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:38
+#: inc/customizer/sections/sort-homepage-section.php:53
+msgid "Blog Section"
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:66
+msgid "Drag and Drop Sections to rearrange."
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:83
+msgid "Rearrange homepage sections and prioritize what your visitors should see first."
+msgstr ""
+
+#: inc/customizer/sections/sort-homepage-section.php:86
+msgid "Rearrange sections on the Homepage"
+msgstr ""
+
+#: inc/customizer/sections/upgrade-to-pro.php:12
+msgid "Check options available in Pro version"
+msgstr ""
+
+#: inc/demo-content.php:35
+msgid "Demo and Documentation"
+msgstr ""
+
+#: inc/demo-content.php:46
+msgid "Check out step-by-step tutorial to create your website like the demo of Travel Tour Pro WordPress theme."
+msgstr ""
+
+#: inc/demo-content.php:57
+msgid "Theme Demo"
+msgstr ""
+
+#: inc/demo-content.php:57
+#: inc/demo-content.php:58
+#: inc/demo-content.php:59
+msgid "Click Here"
+msgstr ""
+
+#: inc/demo-content.php:58
+msgid "Theme Details"
+msgstr ""
+
+#: inc/demo-content.php:59
+msgid "How to use"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Travel Tour Preview"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/starter-content.php:17
+msgid "Home"
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:153
+msgid "Activities"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:142
+msgid "Destinations"
+msgstr ""
+
+#: inc/starter-content.php:40
+msgid "Main Menu"
+msgstr ""
+
+#: inc/starter-content.php:72
+msgid "989-989-9899"
+msgstr ""
+
+#: inc/starter-content.php:73
+msgid "book@travel-tour.com"
+msgstr ""
+
+#: inc/starter-content.php:92
+msgid "Travel Tour is attractive and modern responsive fitness theme"
+msgstr ""
+
+#: inc/starter-content.php:93
+msgid "Explore the best places around the world"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Start your own Travel and Tour Booking Website for your agency."
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Book Now"
+msgstr ""
+
+#: inc/starter-content.php:96
+#: inc/starter-content.php:119
+msgid "#"
+msgstr ""
+
+#: inc/starter-content.php:101
+msgid "700 Destinations"
+msgstr ""
+
+#: inc/starter-content.php:102
+msgid "Our expert team handpicked all destinations in this site"
+msgstr ""
+
+#: inc/starter-content.php:106
+msgid "Best Price Guarantee"
+msgstr ""
+
+#: inc/starter-content.php:107
+msgid "Price match within 48 hours of order confirmation"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Top Notch Support"
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "We are here to help, before, during, and even after your trip."
+msgstr ""
+
+#: inc/starter-content.php:116
+msgid "Reasons to travel with us"
+msgstr ""
+
+#: inc/starter-content.php:117
+msgid "Let your visitors know why they should trust you. A Call To Action button to tell more about you and your services. You can modify this section from Appearance > Customize > Travel Tour Options > CTA Section."
+msgstr ""
+
+#: inc/starter-content.php:118
+msgid "Contact us"
+msgstr ""
+
+#: inc/starter-content.php:122
+msgid " What our clients have to say about us"
+msgstr ""
+
+#: inc/starter-content.php:123
+msgid "Travel Tour Copyright | Powered by <a href=\"https://wordpress.org\">WordPress</a> | Theme by <a href=\"https://thebootstrapthemes.com/\">TheBootstrapThemes</a>"
+msgstr ""
+
+#: inc/starter-content.php:131
+msgid "Trip Types"
+msgstr ""
+
+#: inc/starter-content.php:132
+msgid "Budget travel"
+msgstr ""
+
+#: inc/starter-content.php:133
+msgid "Cultural"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Dog-friendly"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Home stay"
+msgstr ""
+
+#: inc/starter-content.php:143
+msgid "London"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Japan"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "India"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Nepal"
+msgstr ""
+
+#: inc/starter-content.php:154
+msgid "Hiking"
+msgstr ""
+
+#: inc/starter-content.php:155
+msgid "Jungle Safari"
+msgstr ""
+
+#: inc/starter-content.php:156
+msgid "Paragliding"
+msgstr ""
+
+#: inc/starter-content.php:157
+msgid "Peak Climbing"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "Contact"
+msgstr ""
+
+#: inc/starter-content.php:165
+msgid "Phone: +977-1-47012454"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Email: info@xyz-adventure.com"
+msgstr ""
+
+#: inc/starter-content.php:167
+msgid "GPO Box : 5612, Thamel ,Kathmandu "
+msgstr ""
+
+#: inc/starter-content.php:168
+msgid "Fax Number: 503-555-1213"
+msgstr ""
+
+#: inc/starter-content.php:175
+msgid "Great to travel in Nepal thanks to Namaste Nepal Travels & tours"
+msgstr ""
+
+#: inc/starter-content.php:180
+msgid "Highly recommend Namaste Nepal Travels and Tours."
+msgstr ""
+
+#: inc/starter-content.php:180
+msgid "We went for a 6 day trip to Nepal and It was one of the best trips. Sushan dai was very helpful and he organized our stay in comfortable hotels with pick up and drops. Despite a one day extension in our trip he promptly arranged our stay and travel. The best thing about Namaste Nepal Travels is that it is reasonably priced...I highly recommend Namaste Nepal Travels and Tours to everyone.good services"
+msgstr ""
+
+#: inc/starter-content.php:185
+msgid "Awesome experience"
+msgstr ""
+
+#: inc/starter-content.php:185
+msgid "We went for a trip from Kathmandu to Pokhara, jomsom, Muktinath and manakamna temple. It was a very nice experience. Sushan dai was very helpful throughout the trip. Stay were in good hotels. I would definitely suggest this piackage to my friends and family. One of the best travel experience I have had. Thank you sushan dai."
+msgstr ""
+
+#: inc/template-tags.php:30
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#. translators: %s: post author.
+#: inc/template-tags.php:35
+#: inc/template-tags.php:51
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:68
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of categories.
+#: inc/template-tags.php:71
+msgid "Posted in %1$s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:75
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of tags.
+#: inc/template-tags.php:78
+msgid "Tagged %1$s"
+msgstr ""
+
+#. translators: %s: post title
+#: inc/template-tags.php:88
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:105
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/widgets/widgets.php:13
+msgid "Travel Tour Sidebar"
+msgstr ""
+
+#: inc/widgets/widgets.php:23
+msgid "Testimonials"
+msgstr ""
+
+#: inc/widgets/widgets.php:35
+msgid "Footer Widget"
+msgstr ""
+
+#: inc/widgets/widgets.php:37
+msgid "Add widgets here."
+msgstr ""
+
+#: inc/wp_bootstrap_comment_walker.php:88
+msgctxt "1: date, 2: time"
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: inc/wp_bootstrap_comment_walker.php:99
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/wp_bootstrap_comment_walker.php:112
+msgid "Reply "
+msgstr ""
+
+#: inc/wp_bootstrap_comment_walker.php:121
+msgid "Edit "
+msgstr ""
+
+#: layouts/blog/blog-view-full.php:66
+#: layouts/blog/blog-view-grid.php:66
+#: layouts/blog/blog-view-list.php:66
+#: template-parts/content-single.php:33
+msgid "zero comment"
+msgstr ""
+
+#: layouts/blog/blog-view-full.php:66
+#: layouts/blog/blog-view-grid.php:66
+#: layouts/blog/blog-view-list.php:66
+#: template-parts/content-single.php:33
+msgid "one comment"
+msgstr ""
+
+#: layouts/blog/blog-view-full.php:66
+#: layouts/blog/blog-view-grid.php:66
+#: layouts/blog/blog-view-list.php:66
+#: template-parts/content-single.php:33
+msgid "% comments"
+msgstr ""
+
+#: layouts/header/header-layout-one.php:62
+#: searchform.php:2
+#: template-parts/home-sections/banner-section.php:22
+msgid "Search &hellip;"
+msgstr ""
+
+#: layouts/header/header-layout-one.php:63
+#: searchform.php:3
+#: template-parts/home-sections/banner-section.php:23
+msgid "Search for:"
+msgstr ""
+
+#: layouts/homepage/slider/slider-layout-one.php:20
+msgid "View Tours"
+msgstr ""
+
+#: layouts/homepage/slider/slider-layout-three__premium_only.php:22
+msgid "View More"
+msgstr ""
+
+#: layouts/homepage/slider/slider-layout-two__premium_only.php:17
+msgid "Tour"
+msgid_plural "Tours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: layouts/homepage/slider/slider-layout-two__premium_only.php:24
+msgid "View All Tours"
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:37
+#: layouts/homepage/trips/trip-layout-one.php:117
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:32
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:32
+msgid "Duration: "
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:40
+#: layouts/homepage/trips/trip-layout-one.php:120
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:35
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:35
+msgid " days"
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:42
+#: layouts/homepage/trips/trip-layout-one.php:122
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:37
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:37
+msgid " day"
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:48
+#: layouts/homepage/trips/trip-layout-one.php:128
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:43
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:43
+msgid " nights"
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:50
+#: layouts/homepage/trips/trip-layout-one.php:130
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:45
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:45
+msgid " night"
+msgstr ""
+
+#: layouts/homepage/trips/trip-layout-one.php:69
+#: layouts/homepage/trips/trip-layout-one.php:149
+#: layouts/homepage/trips/trip-layout-three__premium_only.php:64
+#: layouts/homepage/trips/trip-layout-two__premium_only.php:64
+msgid "Price: "
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found."
+msgstr ""
+
+#: template-parts/content-none.php:20
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:24
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:29
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:25
+#: template-parts/content-single.php:75
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-page.php:35
+msgid "Edit"
+msgstr ""
+
+#: template-parts/home-sections/offer-section.php:47
+msgid "For Person"
+msgstr ""
+
+#: template-parts/home-sections/offer-section.php:51
+msgid "Learn More"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:88
+msgid "Sort:"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:92
+#: wp-travel-engine/content--template-taxonomy.php:101
+#: wp-travel-engine/content--template-taxonomy.php:107
+msgid "a - z"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:93
+#: wp-travel-engine/content--template-taxonomy.php:110
+#: wp-travel-engine/content--template-taxonomy.php:116
+msgid "z - a"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:99
+msgid "Name"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:166
+msgid "View All"
+msgstr ""
+
+#: wp-travel-engine/content--template-taxonomy.php:173
+msgid "(%d Trip)"
+msgid_plural "(%d Trips)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: wp-travel-engine/template-booking-thank-you.php:13
+msgid "Extra Services:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:17
+msgid "Thank you for booking the trip. Please check your email for confirmation."
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:18
+msgid " Below is your booking detail:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:30
+msgid "Trip Details:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:36
+msgid "Booking ID:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:47
+msgid "Trip ID:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:52
+msgid "Trip Name:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:66
+msgid "Trip Cost:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:72
+msgid "Trip start date:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:103
+msgid "Number of Traveller(s):"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:115
+msgid "Number of Child Traveller(s):"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:163
+msgid "Coupon Discount :"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:197
+msgid "Total Paid:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:203
+msgid "Due:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:217
+msgid "Total Cost:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:243
+msgid "Bank Details:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:249
+msgid "Bank:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:253
+msgid "Account Name:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:257
+msgid "Account Number:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:261
+msgid "Sort Code:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:265
+msgid "IBAN:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:269
+msgid "BIC/SWIFT:"
+msgstr ""
+
+#: wp-travel-engine/template-booking-thank-you.php:310
+msgid "Sorry, you may not have confirmed your booking. Please fill up the form and confirm your booking. Thank you."
+msgstr ""
+
+#: wp-travel-engine/template-checkout-new.php:52
+msgid "Billing Details"
+msgstr ""
+
+#: wp-travel-engine/template-checkout-new.php:70
+msgid "Payment options"
+msgstr ""
+
+#: wp-travel-engine/template-checkout-new.php:83
+msgid "Due payment(%s)"
+msgstr ""
+
+#: wp-travel-engine/template-checkout-new.php:129
+msgid "Payment Method"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:47
+msgid "Start Date: "
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:53
+msgid "Trip Price:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:58
+msgid "Duration:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:61
+msgid "Number of Travellers:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:69
+msgid "Number of Child Travellers:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:80
+msgid "Extra Service(s)"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:94
+msgid "Total Extra Service(s) Cost:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:107
+msgid "Discount(s)"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:121
+msgid "Total discount(s) Cost:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:140
+msgid "Total Traveller(s)"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:141
+msgid "Total Price"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:169
+msgid "Billing Details:"
+msgstr ""
+
+#: wp-travel-engine/template-checkout.php:180
+msgid "Confirm Booking"
+msgstr ""
+
+#: wp-travel-engine/template-trip-search-results.php:52
+msgid "No results found!"
+msgstr ""
+
+#: wp-travel-engine/template-trip-search-results.php:88
+msgid "Previous"
+msgstr ""
+
+#: wp-travel-engine/template-trip-search-results.php:89
+msgid "Next"
+msgstr ""
+
+#: wp-travel-engine/template-trip-search-results.php:90
+msgid "Page"
+msgstr ""

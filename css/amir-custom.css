@@ -1,0 +1,299 @@
+/**
+ * Custom Styles for Amir Travel Europe Theme
+ * Simple and clean design focused on travel and tourism
+ */
+
+/* ===================================
+   Brand Colors
+   =================================== */
+:root {
+    --amir-primary: #1E88E5;      /* Blue - Trust */
+    --amir-secondary: #FFC107;    /* Gold - Luxury */
+    --amir-whatsapp: #25D366;     /* WhatsApp Green */
+    --amir-text: #333333;
+    --amir-light: #f8f9fa;
+}
+
+/* ===================================
+   Floating WhatsApp Button
+   =================================== */
+.floating-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--amir-whatsapp);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+    color: white;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* RTL Support */
+html[dir="rtl"] .floating-whatsapp {
+    left: auto;
+    right: 20px;
+}
+
+/* ===================================
+   Hero Section
+   =================================== */
+.amir-hero {
+    background: linear-gradient(135deg, var(--amir-primary) 0%, #1565C0 100%);
+    padding: 80px 0;
+    color: white;
+    text-align: center;
+}
+
+.amir-hero h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.amir-hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.amir-hero .cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===================================
+   Tour Cards
+   =================================== */
+.tour-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tour-card-body {
+    padding: 20px;
+}
+
+.tour-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--amir-secondary);
+}
+
+.tour-duration,
+.tour-country {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: var(--amir-light);
+    border-radius: 5px;
+    margin: 5px 5px 5px 0;
+    font-size: 0.9rem;
+}
+
+/* ===================================
+   Review Cards
+   =================================== */
+.review-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.review-stars {
+    color: var(--amir-secondary);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.review-author {
+    font-weight: bold;
+    color: var(--amir-primary);
+    margin-top: 15px;
+}
+
+/* ===================================
+   Buttons
+   =================================== */
+.btn-amir-primary {
+    background-color: var(--amir-primary);
+    border-color: var(--amir-primary);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-amir-primary:hover {
+    background-color: #1565C0;
+    border-color: #1565C0;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-amir-whatsapp {
+    background-color: var(--amir-whatsapp);
+    border-color: var(--amir-whatsapp);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-amir-whatsapp:hover {
+    background-color: #128C7E;
+    border-color: #128C7E;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ===================================
+   Featured Tours Section
+   =================================== */
+.featured-tours-section {
+    padding: 60px 0;
+    background-color: var(--amir-light);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: var(--amir-primary);
+}
+
+/* ===================================
+   Arabic Driver Service Section
+   =================================== */
+.arabic-driver-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+}
+
+.driver-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--amir-primary);
+    margin-bottom: 20px;
+}
+
+/* ===================================
+   Contact Form
+   =================================== */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* ===================================
+   Responsive Design
+   =================================== */
+@media (max-width: 768px) {
+    .amir-hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .amir-hero p {
+        font-size: 1rem;
+    }
+    
+    .amir-hero .cta-buttons {
+        flex-direction: column;
+    }
+    
+    .floating-whatsapp {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+        bottom: 15px;
+        left: 15px;
+    }
+    
+    .tour-card img {
+        height: 200px;
+    }
+}
+
+/* ===================================
+   RTL Support Enhancements
+   =================================== */
+html[dir="rtl"] .tour-duration,
+html[dir="rtl"] .tour-country {
+    margin: 5px 0 5px 5px;
+}
+
+html[dir="rtl"] .amir-hero .cta-buttons {
+    flex-direction: row-reverse;
+}
