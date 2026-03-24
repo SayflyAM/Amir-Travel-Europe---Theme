@@ -39,7 +39,7 @@
   if (!empty(get_theme_mod( 'travel_tour_cta_section_button_label', '' ))) {
     $button_label = get_theme_mod( 'travel_tour_cta_section_button_label', '' );
   } else {
-    $button_label = esc_html_e('Read more','default');
+    $button_label = esc_html__('Read more','default');
   }
 
   // Image
@@ -56,11 +56,11 @@
   <div class="container-xl">
     <div class="position-absolute top-0 bottom-0 start-0 end-0 z-1 bg-black opacity-50"></div>
     <div class="position-relative d-flex flex-column justify-content-start align-items-center py-96 text-light z-2">
-      <h2 class="text-light"><?php esc_html_e($title); ?></h2>
-      <p class="mb-40"><?php esc_html_e($excerpt); ?></p> 
+      <h2 class="text-light"><?php echo esc_html($title); ?></h2>
+      <p class="mb-40"><?php echo esc_html($excerpt); ?></p> 
       <?php if ($button_url) : ?>
-      <a href="<?php echo $button_url; ?>" title="<?php esc_html_e($button_label); ?>" class="btn btn-secondary fs-6 py-12 px-24">
-        <?php esc_html_e($button_label); ?>
+      <a href="<?php echo $button_url; ?>" title="<?php echo esc_attr($button_label); ?>" class="btn btn-secondary fs-6 py-12 px-24">
+        <?php echo esc_html($button_label); ?>
       </a>
       <?php endif; ?>
     </div>
